@@ -1,0 +1,4441 @@
+make.exe all --print-data-base --no-builtin-variables --no-builtin-rules --question
+ϵͳ�Ҳ���ָ�����ļ���
+make.exe: *** No rule to make target 'all'.  Stop.
+
+# GNU Make 4.2.1
+# Built for x86_64-w64-mingw32
+# Copyright (C) 1988-2016 Free Software Foundation, Inc.
+# License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
+# This is free software: you are free to change and redistribute it.
+# There is NO WARRANTY, to the extent permitted by law.
+
+# Make data base, printed on Fri Jan 02 21:56:21 2026
+
+# Variables
+
+# 'override' directive
+GNUMAKEFLAGS := 
+# automatic
+<D = $(patsubst %/,%,$(patsubst %\,%,$(dir $<)))
+# makefile (from 'Makefile', line 105)
+UINCLUDE = user/include/ user/libs/
+# automatic
+?F = $(notdir $?)
+# environment
+QTMSBUILD = C:\Users\10388\AppData\Local\QtMsBuild
+# environment
+NODE_TLS_REJECT_UNAUTHORIZED = undefined
+# environment
+ICUBE_PROVIDER = Spring
+# environment
+VSCODE_CODE_CACHE_PATH = C:\Users\10388\AppData\Roaming\Trae\CachedData\120fb78dfbad5923994461d893b21375df29c585
+# default
+.SHELLFLAGS := -c
+# makefile (from 'Makefile', line 15)
+QEMU := qemu-system-riscv64
+# environment
+VSCODE_CRASH_REPORTER_PROCESS_TYPE = extensionHost
+# makefile
+MAKEFLAGS = pqrR
+# makefile (from 'Makefile', line 74)
+create_target_cc = $(call create_target,$(1),$(2),$(3),$(CC),$(CFLAGS))
+# makefile (from 'Makefile', line 108)
+USRCDIR = user
+# makefile (from 'Makefile', line 82)
+asmfile = $(call cgtype,$(call toobj,$(1)),o,asm)
+# automatic
+?D = $(patsubst %/,%,$(patsubst %\,%,$(dir $?)))
+# automatic
+@D = $(patsubst %/,%,$(patsubst %\,%,$(dir $@)))
+# environment
+HOMEDRIVE = C:
+# automatic
+@F = $(notdir $@)
+# automatic
+^D = $(patsubst %/,%,$(patsubst %\,%,$(dir $^)))
+# makefile
+CURDIR := d:/����ϵͳ/lab6
+# environment
+VSCODE_BUILTIN_EXTENSIONS_PATH = c:\Users\10388\AppData\Local\Programs\Trae\resources\app\extensions
+# default
+SHELL := sh.exe
+# makefile (from 'Makefile', line 52)
+RM := rm -f
+# environment
+WINDIR = C:\WINDOWS
+# environment
+VSCODE_NLS_CONFIG = {"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"C:\\Users\\10388\\AppData\\Local\\Programs\\Trae\\resources\\app\\out\\nls.zh-cn.messages.json","locale":"zh-cn","availableLanguages":{}}
+# makefile (from 'Makefile', line 193)
+ALLDEPS = $(ALLOBJS:.o=.d)
+# makefile (from 'Makefile', line 85)
+filename = $(basename $(notdir $(1)))
+# makefile (from 'tools/function.mk', line 79)
+cc_compile = $(eval $(call do_cc_compile,$(1),$(2),$(3),$(4)))
+# makefile (from 'Makefile', line 96)
+CFLAGS := -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/
+# environment
+ONEDRIVE = C:\Users\10388\OneDrive
+# makefile (from 'tools/function.mk', line 49)
+define do_add_objs_to_packet
+__temp_packet__ := $(call packetname,$(2))
+ifeq ($$(origin $$(__temp_packet__)),undefined)
+$$(__temp_packet__) :=
+endif
+$$(__temp_packet__) += $(1)
+endef
+# makefile (from 'Makefile', line 131)
+USER_BINS :=  obj/__user_matrix.out obj/__user_pgdir.out obj/__user_forktest.out obj/__user_faultreadkernel.out obj/__user_testbss.out obj/__user_badsegment.out obj/__user_yield.out obj/__user_spin.out obj/__user_softint.out obj/__user_waitkill.out obj/__user_hello.out obj/__user_priority.out obj/__user_exit.out obj/__user_divzero.out obj/__user_faultread.out obj/__user_forktree.out obj/__user_badarg.out
+# environment
+PATHEXT = .COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC
+# makefile (from 'tools/function.mk', line 1)
+MAKEFILE_LIST :=  Makefile tools/function.mk
+# environment
+ICUBE_BUILD_TIME = 2025-12-29T12:21:50.019Z
+# makefile (from 'Makefile', line 70)
+USER_PREFIX := __user_
+# environment
+TMP = C:\Users\10388\AppData\Local\Temp
+# makefile (from 'Makefile', line 30)
+HOSTCC := gcc
+# makefile (from 'tools/function.mk', line 23)
+define cc_template
+$$(call todep,$(1),$(4)): $(1) | $$$$(dir $$$$@)
+	@$(2) -I$$(dir $(1)) $(3) -MM $$< -MT "$$(patsubst %.d,%.o,$$@) $$@"> $$@
+$$(call toobj,$(1),$(4)): $(1) | $$$$(dir $$$$@)
+	@echo + cc $$<
+	$(V)$(2) -I$$(dir $(1)) $(3) -c $$< -o $$@
+ALLOBJS += $$(call toobj,$(1),$(4))
+endef
+# makefile (from 'Makefile', line 49)
+COPY := cp
+# environment
+ICUBE_QUALITY = stable
+# makefile (from 'Makefile', line 242)
+RUN_PREFIX := _binary_obj___user_
+# environment
+PROGRAMW6432 = C:\Program Files
+# environment
+ZES_ENABLE_SYSMAN = 1
+# makefile (from 'Makefile', line 53)
+AWK := awk
+# environment
+PROGRAMDATA = C:\ProgramData
+# makefile (from 'Makefile', line 120)
+define uprog_ld
+__user_bin__ := $$(call ubinfile,$(1))
+USER_BINS += $$(__user_bin__)
+$$(__user_bin__): tools/user.ld
+$$(__user_bin__): $$(UOBJS)
+$$(__user_bin__): $(1) | $$$$(dir $$$$@)
+	$(V)$(LD) $(LDFLAGS) -T tools/user.ld -o $$@ $$(UOBJS) $(1)
+	@$(OBJDUMP) -S $$@ > $$(call cgtype,$$<,o,asm)
+	@$(OBJDUMP) -t $$@ | sed '1,/SYMBOL TABLE/d; s/ .* / /; /^$$$$/d' > $$(call cgtype,$$<,o,sym)
+endef
+# environment
+ICUBE_MARSCODE_VERSION = 1.0.27449
+# default
+MAKE_HOST := x86_64-w64-mingw32
+# environment
+NO_PROXY = 
+# environment
+__TELEMETRY_CLIENT_ID = 4dcf7b73-0879-4a30-866f-8ac6bf4394d5
+# makefile (from 'Makefile', line 6)
+V := @
+# environment
+COMMONPROGRAMW6432 = C:\Program Files\Common Files
+# environment
+EFC_11368 = 1
+# makefile (from 'Makefile', line 195)
+IGNORE_ALLDEPS = clean dist-clean grade touch print-.+ run-.+ build-.+ handin
+# makefile (from 'tools/function.mk', line 58)
+define do_create_target
+__temp_target__ = $(call totarget,$(1))
+__temp_objs__ = $$(foreach p,$(call packetname,$(2)),$$($$(p))) $(3)
+TARGETS += $$(__temp_target__)
+ifneq ($(4),)
+$$(__temp_target__): $$(__temp_objs__) | $$$$(dir $$$$@)
+	$(V)$(4) $(5) $$^ -o $$@
+else
+$$(__temp_target__): $$(__temp_objs__) | $$$$(dir $$$$@)
+endif
+endef
+# makefile (from 'Makefile', line 166)
+kernel = $(call totarget,kernel)
+# environment
+ICUBE_USE_IPV6 = false
+# makefile (from 'Makefile', line 81)
+objfile = $(call toobj,$(1))
+# environment
+PROCESSOR_ARCHITECTURE = AMD64
+# environment
+ICUBE_BUILD_VERSION = 1.0.27449
+# makefile (from 'tools/function.mk', line 82)
+add_files = $(eval $(call do_add_files_to_packet,$(1),$(2),$(3),$(4),$(5)))
+# environment
+USERPROFILE = C:\Users\10388
+# environment
+ALLUSERSPROFILE = C:\ProgramData
+# makefile (from 'Makefile', line 131)
+__user_bin__ := obj/__user_badarg.out
+# environment
+NUMBER_OF_PROCESSORS = 8
+# environment
+ELECTRON_RUN_AS_NODE = 1
+# environment
+ISARCHMATCHED = 1
+# makefile (from 'Makefile', line 44)
+LDFLAGS := -m elf64lriscv -nostdlib --gc-sections
+# default
+.FEATURES := target-specific order-only second-expansion else-if shortest-stem undefine oneshell archives jobserver output-sync
+# makefile (from 'Makefile', line 214)
+QEMUOPTS = -hda $(UCOREIMG) -drive file=$(SWAPIMG),media=disk,cache=writeback
+# makefile (from 'tools/function.mk', line 90)
+read_packet = $(foreach p,$(call packetname,$(1)),$($(p)))
+# automatic
+%F = $(notdir $%)
+# makefile (from 'Makefile', line 1)
+PROJ := lab6
+# makefile (from 'Makefile', line 256)
+GRADE_GDB_IN := .gdb.in
+# environment
+TRAE_CONFIG_CHANNEL = trae-config-channel
+# makefile (from 'Makefile', line 56)
+TR := tr
+# makefile (from 'Makefile', line 2)
+EMPTY := 
+# environment
+VTUNE_PROFILER_2025_DIR = C:\Program Files (x86)\Intel\oneAPI\vtune\2025.1
+# environment
+COMPUTERNAME = HAPPYPC
+# makefile (from 'Makefile', line 31)
+HOSTCFLAGS := -Wall -O2
+# environment
+PROGRAMFILES = C:\Program Files
+# makefile (from 'Makefile', line 258)
+HANDIN := projlab6-handin.tar.gz
+# default
+.LOADED := 
+# environment
+DRIVERDATA = C:\Windows\System32\Drivers\DriverData
+# makefile (from 'Makefile', line 189)
+__temp_target__ = bin/ucore.img
+# environment
+VSCODE_CWD = C:\Users\10388\AppData\Local\Programs\Trae
+# environment
+VSCODE_RUN_IN_ELECTRON = true
+# makefile (from 'tools/function.mk', line 85)
+add_objs = $(eval $(call do_add_objs_to_packet,$(1),$(2)))
+# environment
+ORIGINAL_XDG_CURRENT_DESKTOP = undefined
+# environment
+ICUBE_IS_ELECTRON = true
+# environment
+PUBLIC = C:\Users\Public
+# makefile (from 'Makefile', line 4)
+SLASH := /
+# makefile (from 'Makefile', line 54)
+SED := sed
+# makefile (from 'Makefile', line 68)
+listf_cc = $(call listf,$(1),$(CTYPE))
+# makefile (from 'Makefile', line 89)
+match = $(shell echo $(2) | $(AWK) '{for(i=1;i<=NF;i++){if(match("$(1)","^"$$(i)"$$")){exit 1;}}}'; echo $$?)
+# environment
+EXPERIMENTAL_HTTP_PROXY_SUPPORT = true
+# environment
+ICUBE_PRODUCT_PROVIDER = Spring
+# environment
+ICUBE_APP_VERSION = 3.5.14
+# makefile (from 'tools/function.mk', line 17)
+totarget = $(addprefix $(BINDIR)$(SLASH),$(1))
+# environment
+APPLICATION_INSIGHTS_NO_DIAGNOSTIC_CHANNEL = true
+# environment
+COMMONPROGRAMFILES = C:\Program Files\Common Files
+# environment
+LOGONSERVER = \\HAPPYPC
+# makefile (from 'Makefile', line 115)
+__objs_ulibs :=  obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o
+# makefile (from 'Makefile', line 118)
+UOBJS :=  obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o  obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# environment
+AHA_CHROME_CRASHPAD_PIPE_NAME = \\.\pipe\crashpad_27796_YVSJSGXZSEMROGXU
+# makefile (from 'Makefile', line 136)
+KINCLUDE = kern/debug/ kern/driver/ kern/trap/ kern/mm/ kern/libs/ kern/sync/ kern/fs/ kern/process kern/schedule kern/syscall
+# environment
+ONEDRIVECONSUMER = C:\Users\10388\OneDrive
+# environment
+VSCODE_HANDLES_UNCAUGHT_ERRORS = true
+# environment
+USERDOMAIN = HAPPYPC
+# environment
+ICUBE_ENABLE_MARSCODE_NLS = 1
+# makefile (from 'Makefile', line 50)
+MKDIR := mkdir -p
+# makefile (from 'Makefile', line 161)
+__objs_kernel :=  obj/kern/init/init.o obj/kern/init/entry.o obj/kern/libs/readline.o obj/kern/libs/stdio.o obj/kern/debug/kmonitor.o obj/kern/debug/kdebug.o obj/kern/debug/panic.o obj/kern/driver/intr.o obj/kern/driver/picirq.o obj/kern/driver/console.o obj/kern/driver/clock.o obj/kern/driver/dtb.o obj/kern/trap/trapentry.o obj/kern/trap/trap.o obj/kern/mm/default_pmm.o obj/kern/mm/kmalloc.o obj/kern/mm/vmm.o obj/kern/mm/pmm.o obj/kern/process/proc.o obj/kern/process/switch.o obj/kern/process/entry.o obj/kern/schedule/default_sched.o obj/kern/schedule/default_sched_stride.o obj/kern/schedule/sched.o obj/kern/syscall/syscall.o
+# makefile (from 'Makefile', line 100)
+__objs_libs :=  obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# environment
+MAKELEVEL := 0
+# makefile (from 'Makefile', line 262)
+MAKEOPTS := --quiet --no-print-directory
+# default
+MAKE = $(MAKE_COMMAND)
+# default
+MAKECMDGOALS := all
+# environment
+PATH = C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\VMware\VMware Workstation\bin\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\TDM-GCC-64\bin;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Redis\;C:\Program Files\Git\cmd;D:\CPUSoft\mingw64\bin;C:\Program Files\cursor\resources\app\bin;C:\Program Files\nodejs\;c:\Users\10388\AppData\Local\Programs\Trae\bin;c:\Users\10388\AppData\Local\Programs\Trae CN\bin;C:\Users\10388\AppData\Local\Programs\Python\Python311\Scripts\;C:\Users\10388\AppData\Local\Programs\Python\Python311\;C:\Users\10388\AppData\Local\Programs\Python\Python310\Scripts\;C:\Users\10388\AppData\Local\Programs\Python\Python310\;D:\python\python3.12.4\Scripts\;D:\python\python3.12.4\;C:\Users\10388\AppData\Local\Microsoft\WindowsApps;D:\Microsoft VS Code\vscode\bin;D:\CPUSoft\iverilog\bin;D:\CPUSoft\iverilog\gtkwave\bin;C:\Users\10388\AppData\Roaming\npm;c:\Users\10388\AppData\Local\Programs\Trae\resources\app\bin\lib
+# makefile (from 'Makefile', line 163)
+KOBJS = $(call read_packet,kernel libs)
+# makefile (from 'Makefile', line 189)
+__temp_objs__ = $(foreach p,__objs_,$($(p))) 
+# makefile (from 'Makefile', line 257)
+GRADE_QEMU_OUT := .qemu.out
+# makefile (from 'Makefile', line 60)
+BINDIR := bin
+# makefile (from 'Makefile', line 35)
+CC := riscv64-unknown-elf-gcc
+# environment
+VSCODE_ESM_ENTRYPOINT = vs/workbench/api/node/extensionHostProcess
+# default
+MAKE_VERSION := 4.2.1
+# makefile (from 'tools/function.mk', line 92)
+add_dependency = $(eval $(1): $(2))
+# environment
+ICUBE_MACHINE_ID = c19ee7f76b80ffa750713c4fff0d96138b50627a5f7af0edf801118fcb8b5531
+# makefile (from 'Makefile', line 212)
+.DEFAULT_GOAL := TARGETS
+# makefile (from 'tools/function.mk', line 20)
+packetname = $(if $(1),$(addprefix $(OBJPREFIX),$(1)),$(OBJPREFIX))
+# makefile (from 'Makefile', line 94)
+INCLUDE = libs/
+# makefile (from 'Makefile', line 80)
+cgtype = $(patsubst %.$(2),%.$(3),$(1))
+# makefile (from 'tools/function.mk', line 15)
+todep = $(patsubst %.o,%.d,$(call toobj,$(1),$(2)))
+# environment
+PROGRAMFILES(X86) = C:\Program Files (x86)
+# automatic
+%D = $(patsubst %/,%,$(patsubst %\,%,$(dir $%)))
+# environment
+ICUBE_ELECTRON_PATH = C:\Users\10388\AppData\Local\Programs\Trae\Trae.exe
+# environment
+LOCALAPPDATA = C:\Users\10388\AppData\Local
+# makefile (from 'Makefile', line 10)
+GCCPREFIX := riscv64-unknown-elf-
+# environment
+PSMODULEPATH = C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules
+# default
+MAKE_COMMAND := make.exe
+# makefile (from 'Makefile', line 98)
+LIBDIR = libs
+# makefile (from 'Makefile', line 159)
+KCFLAGS = $(addprefix -I,$(KINCLUDE))
+# default
+.VARIABLES := 
+# automatic
+*F = $(notdir $*)
+# environment
+PROCESSOR_IDENTIFIER = Intel64 Family 6 Model 140 Stepping 1, GenuineIntel
+# environment
+OS = Windows_NT
+# environment
+VSCODE_IPC_HOOK = \\.\pipe\4bed8bfc-1.104.3-main-sock
+# makefile (from 'tools/function.mk', line 88)
+create_target = $(eval $(call do_create_target,$(1),$(2),$(3),$(4),$(5)))
+# makefile (from 'Makefile', line 40)
+CTYPE := c S
+# makefile (from 'Makefile', line 189)
+TARGETS :=  bin/kernel bin/ucore.img
+# makefile (from 'Makefile', line 77)
+add_files_host = $(call add_files,$(1),$(HOSTCC),$(HOSTCFLAGS),$(2),$(3))
+# makefile (from 'Makefile', line 19)
+SPIKE := spike
+# environment
+HOMEPATH = \Users\10388
+# environment
+COMMONPROGRAMFILES(X86) = C:\Program Files (x86)\Common Files
+# environment
+PROMPT = $P$G
+# environment
+MFLAGS = -pqrR
+# automatic
+*D = $(patsubst %/,%,$(patsubst %\,%,$(dir $*)))
+# makefile (from 'Makefile', line 181)
+UCOREIMG := bin/ucore.img
+# environment
+ELECTRON_FORCE_IS_PACKAGED = true
+# environment
+SYSTEMROOT = C:\WINDOWS
+# automatic
++D = $(patsubst %/,%,$(patsubst %\,%,$(dir $+)))
+# makefile (from 'Makefile', line 47)
+OBJDUMP := riscv64-unknown-elf-objdump
+# automatic
++F = $(notdir $+)
+# makefile (from 'Makefile', line 116)
+__objs_uprog :=  obj/user/matrix.o obj/user/pgdir.o obj/user/forktest.o obj/user/faultreadkernel.o obj/user/testbss.o obj/user/badsegment.o obj/user/yield.o obj/user/spin.o obj/user/softint.o obj/user/waitkill.o obj/user/hello.o obj/user/priority.o obj/user/exit.o obj/user/divzero.o obj/user/faultread.o obj/user/forktree.o obj/user/badarg.o
+# makefile (from 'Makefile', line 112)
+UCFLAGS = $(addprefix -I,$(UINCLUDE))
+# makefile (from 'Makefile', line 42)
+LD := riscv64-unknown-elf-ld
+# environment
+APPDATA = C:\Users\10388\AppData\Roaming
+# environment
+USERNAME = 10388
+# environment
+TEMP = C:\Users\10388\AppData\Local\Temp
+# makefile (from 'Makefile', line 161)
+__temp_packet__ := __objs_kernel
+# makefile (from 'Makefile', line 84)
+symfile = $(call cgtype,$(call toobj,$(1)),o,sym)
+# environment
+COMSPEC = C:\WINDOWS\system32\cmd.exe
+# makefile (from 'Makefile', line 73)
+add_files_cc = $(call add_files,$(1),$(CC),$(CFLAGS) $(3),$(2),$(4))
+# makefile (from 'tools/function.mk', line 71)
+define do_finish_all
+ALLDEPS = $$(ALLOBJS:.o=.d)
+$$(sort $$(dir $$(ALLOBJS)) $(BINDIR)$(SLASH) $(OBJDIR)$(SLASH)):
+	@$(MKDIR) $$@
+endef
+# default
+MAKEFILES := 
+# makefile (from 'Makefile', line 86)
+ubinfile = $(call outfile,$(addprefix $(USER_PREFIX),$(call filename,$(1))))
+# makefile (from 'Makefile', line 260)
+TOUCH_FILES := kern/process/proc.c
+# automatic
+<F = $(notdir $<)
+# makefile (from 'Makefile', line 55)
+SH := sh
+# makefile (from 'Makefile', line 161)
+ALLOBJS :=  obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/user/matrix.o obj/user/pgdir.o obj/user/forktest.o obj/user/faultreadkernel.o obj/user/testbss.o obj/user/badsegment.o obj/user/yield.o obj/user/spin.o obj/user/softint.o obj/user/waitkill.o obj/user/hello.o obj/user/priority.o obj/user/exit.o obj/user/divzero.o obj/user/faultread.o obj/user/forktree.o obj/user/badarg.o obj/kern/init/init.o obj/kern/init/entry.o obj/kern/libs/readline.o obj/kern/libs/stdio.o obj/kern/debug/kmonitor.o obj/kern/debug/kdebug.o obj/kern/debug/panic.o obj/kern/driver/intr.o obj/kern/driver/picirq.o obj/kern/driver/console.o obj/kern/driver/clock.o obj/kern/driver/dtb.o obj/kern/trap/trapentry.o obj/kern/trap/trap.o obj/kern/mm/default_pmm.o obj/kern/mm/kmalloc.o obj/kern/mm/vmm.o obj/kern/mm/pmm.o obj/kern/process/proc.o obj/kern/process/switch.o obj/kern/process/entry.o obj/kern/schedule/default_sched.o obj/kern/schedule/default_sched_stride.o obj/kern/schedule/sched.o obj/kern/syscall/syscall.o
+# makefile (from 'Makefile', line 59)
+OBJDIR := obj
+# makefile (from 'tools/function.mk', line 11)
+toobj = $(addprefix $(OBJDIR)$(SLASH)$(if $(2),$(2)$(SLASH)), $(addsuffix .o,$(basename $(1))))
+# makefile (from 'tools/function.mk', line 33)
+do_cc_compile = $$(foreach f,$(1),$$(eval $$(call cc_template,$$(f),$(2),$(3),$(4))))
+# environment
+LC_ALL = C
+# makefile (from 'tools/function.mk', line 94)
+finish_all = $(eval $(call do_finish_all))
+# makefile (from 'Makefile', line 33)
+GDB := riscv64-unknown-elf-gdb
+# makefile (from 'Makefile', line 83)
+outfile = $(call cgtype,$(call toobj,$(1)),o,out)
+# automatic
+^F = $(notdir $^)
+# makefile (from 'Makefile', line 46)
+OBJCOPY := riscv64-unknown-elf-objcopy
+# makefile (from 'Makefile', line 51)
+MV := mv
+# default
+SUFFIXES := 
+# environment
+SYSTEMDRIVE = C:
+# makefile (from 'tools/function.mk', line 1)
+OBJPREFIX := __objs_
+# makefile (from 'Makefile', line 3)
+SPACE := $(subst ,, )
+# environment
+SESSIONNAME = Console
+# environment
+ICUBE_CODEMAIN_SESSION = a381146d-2fe6-4124-8730-a328e0b49447
+# environment
+PROCESSOR_REVISION = 8c01
+# environment
+ICUBE_VSCODE_VERSION = 1.104.3
+# default
+.RECIPEPREFIX := 
+# makefile (from 'Makefile', line 78)
+create_target_host = $(call create_target,$(1),$(2),$(3),$(HOSTCC),$(HOSTCFLAGS))
+# environment
+VSCODE_EXTENSIONS_PATH = c:\Users\10388\.trae\extensions
+# makefile (from 'Makefile', line 57)
+TOUCH := touch -c
+# makefile (from 'tools/function.mk', line 38)
+define do_add_files_to_packet
+__temp_packet__ := $(call packetname,$(4))
+ifeq ($$(origin $$(__temp_packet__)),undefined)
+$$(__temp_packet__) :=
+endif
+__temp_objs__ := $(call toobj,$(1),$(5))
+$$(foreach f,$(1),$$(eval $$(call cc_template,$$(f),$(2),$(3),$(5))))
+$$(__temp_packet__) += $$(__temp_objs__)
+endef
+# environment
+ICUBE_PROXY_HOST = 127.0.0.1
+# makefile (from 'Makefile', line 147)
+KSRCDIR = kern/init kern/libs kern/debug kern/driver kern/trap kern/mm kern/sync kern/fs kern/process kern/schedule kern/syscall
+# makefile (from 'tools/function.mk', line 7)
+listf = $(filter $(if $(2),$(addprefix %.,$(2)),%), $(wildcard $(addsuffix $(SLASH)*,$(1))))
+# environment
+LANG = C
+# environment
+PROCESSOR_LEVEL = 6
+# makefile (from 'Makefile', line 110)
+ULIBDIR = user/libs
+# environment
+VSCODE_PID = 27796
+# environment
+USERDOMAIN_ROAMINGPROFILE = HAPPYPC
+# variable set hash-table stats:
+# Load=212/1024=21%, Rehash=0, Collisions=1192/2000=60%
+
+# Pattern-specific Variable Values
+
+# No pattern-specific variable values.
+
+# Directories
+
+# user (key d:/����ϵͳ/lab6/user, mtime 1767361218): 20 files, no impossibilities.
+# kern/libs (key d:/����ϵͳ/lab6/kern/libs, mtime 1767361216): 4 files, no impossibilities.
+# kern/debug (key d:/����ϵͳ/lab6/kern/debug, mtime 1767361215): 8 files, no impossibilities.
+# libs (key d:/����ϵͳ/lab6/libs, mtime 1767361217): 19 files, no impossibilities.
+# . (key d:/����ϵͳ/lab6, mtime 1767361305): 12 files, no impossibilities.
+# kern/sync (key d:/����ϵͳ/lab6/kern/sync, mtime 1767361216): 3 files, no impossibilities.
+# kern/fs: could not be stat'd.
+# kern/mm (key d:/����ϵͳ/lab6/kern/mm, mtime 1767361216): 12 files, no impossibilities.
+# kern/trap (key d:/����ϵͳ/lab6/kern/trap, mtime 1767361216): 5 files, no impossibilities.
+# kern/driver (key d:/����ϵͳ/lab6/kern/driver, mtime 1767361216): 13 files, no impossibilities.
+# kern/schedule (key d:/����ϵͳ/lab6/kern/schedule, mtime 1767361216): 7 files, no impossibilities.
+# user/libs (key d:/����ϵͳ/lab6/user/libs, mtime 1767361218): 10 files, no impossibilities.
+# kern/process (key d:/����ϵͳ/lab6/kern/process, mtime 1767361216): 6 files, no impossibilities.
+# kern/init (key d:/����ϵͳ/lab6/kern/init, mtime 1767361216): 4 files, no impossibilities.
+# kern/syscall (key d:/����ϵͳ/lab6/kern/syscall, mtime 1767361216): 4 files, no impossibilities.
+
+# 127 files, no impossibilities in 15 directories.
+
+# Implicit Rules
+
+run-%: build-%
+#  recipe to execute (from 'Makefile', line 246):
+	$(V)$(SPIKE) $(UCOREIMG)
+
+run-nox-%: build-%
+#  recipe to execute (from 'Makefile', line 249):
+	$(V)$(QEMU) -serial mon:stdio $(QEMUOPTS) -nographic
+
+build-%: touch
+#  recipe to execute (from 'Makefile', line 252):
+	$(V)$(MAKE) $(MAKEOPTS) "DEFS+=-DTEST=$* -DTESTSTART=$(RUN_PREFIX)$*_out_start -DTESTSIZE=$(RUN_PREFIX)$*_out_size"
+
+print-%:
+#  recipe to execute (from 'Makefile', line 272):
+	@echo $($(shell echo $(patsubst print-%,%,$@) | $(TR) [a-z] [A-Z]))
+
+%.c:
+
+%.S:
+
+%.h:
+
+# 7 implicit rules, 0 (0.0%) terminal.
+
+# Files
+
+# Not a target:
+tools/user.ld:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/__user_yield.out: obj/user/yield.o tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o | obj/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/__user_yield.out
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 131):
+	@riscv64-unknown-elf-ld -m elf64lriscv -nostdlib --gc-sections -T tools/user.ld -o $@ $(UOBJS) obj/user/yield.o
+	@riscv64-unknown-elf-objdump -S $@ > $(call cgtype,$<,o,asm)
+	@riscv64-unknown-elf-objdump -t $@ | sed '1,/SYMBOL TABLE/d; s/ .* / /; /^$$/d' > $(call cgtype,$<,o,sym)
+
+# Not a target:
+kern/syscall/syscall.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/kern/debug/kmonitor.d: kern/debug/kmonitor.c | obj/kern/debug/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/debug/kmonitor.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@riscv64-unknown-elf-gcc -I$(dir kern/debug/kmonitor.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/kern/debug/panic.d: kern/debug/panic.c | obj/kern/debug/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/debug/panic.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@riscv64-unknown-elf-gcc -I$(dir kern/debug/panic.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/user/libs/:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 193):
+	@mkdir -p $@
+
+handin: packall
+#  Phony target (prerequisite of .PHONY).
+#  Implicit rule search has not been done.
+#  File does not exist.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 283):
+	@echo Please visit http://learn.tsinghua.edu.cn and upload $(HANDIN). Thanks!
+
+obj/kern/mm/pmm.d: kern/mm/pmm.c | obj/kern/mm/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/mm/pmm.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@riscv64-unknown-elf-gcc -I$(dir kern/mm/pmm.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+bin/:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 193):
+	@mkdir -p $@
+
+obj/kern/driver/picirq.o: kern/driver/picirq.c | obj/kern/driver/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/driver/picirq.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir kern/driver/picirq.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -c $< -o $@
+
+qemu: bin/ucore.img
+#  Phony target (prerequisite of .PHONY).
+#  Implicit rule search has not been done.
+#  File does not exist.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 219):
+	$(V)$(QEMU) \
+		-machine virt \
+		-nographic \
+		-bios default \
+		-device loader,file=$(UCOREIMG),addr=0x80200000
+
+obj/user/matrix.d: user/matrix.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/matrix.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@riscv64-unknown-elf-gcc -I$(dir user/matrix.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/kern/libs/readline.d: kern/libs/readline.c | obj/kern/libs/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/libs/readline.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@riscv64-unknown-elf-gcc -I$(dir kern/libs/readline.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/kern/init/entry.o: kern/init/entry.S | obj/kern/init/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/init/entry.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir kern/init/entry.S) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -c $< -o $@
+
+obj/user/libs/stdio.o: user/libs/stdio.c | obj/user/libs/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/libs/stdio.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 115):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir user/libs/stdio.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -c $< -o $@
+
+obj/kern/mm/kmalloc.d: kern/mm/kmalloc.c | obj/kern/mm/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/mm/kmalloc.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@riscv64-unknown-elf-gcc -I$(dir kern/mm/kmalloc.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+# Not a target:
+user/badarg.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/libs/string.o: libs/string.c | obj/libs/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/libs/string.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 100):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir libs/string.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/  -c $< -o $@
+
+obj/kern/syscall/syscall.o: kern/syscall/syscall.c | obj/kern/syscall/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/syscall/syscall.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir kern/syscall/syscall.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -c $< -o $@
+
+# Not a target:
+libs/hash.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+gdb:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 234):
+	riscv64-unknown-elf-gdb \
+    -ex 'file bin/kernel' \
+    -ex 'set arch riscv:rv64' \
+    -ex 'target remote localhost:1234'
+
+obj/kern/mm/default_pmm.o: kern/mm/default_pmm.c | obj/kern/mm/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/mm/default_pmm.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir kern/mm/default_pmm.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -c $< -o $@
+
+obj/user/spin.d: user/spin.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/spin.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@riscv64-unknown-elf-gcc -I$(dir user/spin.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+bin/ucore.img: bin/kernel | bin/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := bin/ucore.img
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := bin/kernel
+# automatic
+# | := 
+# automatic
+# < := bin/kernel
+# automatic
+# ^ := bin/kernel
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 187):
+	$(OBJCOPY) $(kernel) --strip-all -O binary $@
+
+# Not a target:
+all:
+#  Command line target.
+#  Implicit rule search has been done.
+#  File does not exist.
+#  File has not been updated.
+
+# Not a target:
+user/waitkill.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+# Not a target:
+user/faultreadkernel.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/kern/syscall/:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 193):
+	@mkdir -p $@
+
+obj/user/divzero.d: user/divzero.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/divzero.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@riscv64-unknown-elf-gcc -I$(dir user/divzero.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/user/forktree.o: user/forktree.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/forktree.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir user/forktree.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -c $< -o $@
+
+.PHONY: qemu spike grade touch clean dist-clean handin packall tags
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/kern/libs/stdio.d: kern/libs/stdio.c | obj/kern/libs/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/libs/stdio.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@riscv64-unknown-elf-gcc -I$(dir kern/libs/stdio.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/__user_matrix.out: obj/user/matrix.o tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o | obj/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/__user_matrix.out
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 131):
+	@riscv64-unknown-elf-ld -m elf64lriscv -nostdlib --gc-sections -T tools/user.ld -o $@ $(UOBJS) obj/user/matrix.o
+	@riscv64-unknown-elf-objdump -S $@ > $(call cgtype,$<,o,asm)
+	@riscv64-unknown-elf-objdump -t $@ | sed '1,/SYMBOL TABLE/d; s/ .* / /; /^$$/d' > $(call cgtype,$<,o,sym)
+
+obj/kern/debug/:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 193):
+	@mkdir -p $@
+
+obj/__user_divzero.out: obj/user/divzero.o tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o | obj/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/__user_divzero.out
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 131):
+	@riscv64-unknown-elf-ld -m elf64lriscv -nostdlib --gc-sections -T tools/user.ld -o $@ $(UOBJS) obj/user/divzero.o
+	@riscv64-unknown-elf-objdump -S $@ > $(call cgtype,$<,o,asm)
+	@riscv64-unknown-elf-objdump -t $@ | sed '1,/SYMBOL TABLE/d; s/ .* / /; /^$$/d' > $(call cgtype,$<,o,sym)
+
+obj/user/forktest.o: user/forktest.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/forktest.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir user/forktest.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -c $< -o $@
+
+obj/kern/mm/default_pmm.d: kern/mm/default_pmm.c | obj/kern/mm/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/mm/default_pmm.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@riscv64-unknown-elf-gcc -I$(dir kern/mm/default_pmm.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/user/libs/panic.o: user/libs/panic.c | obj/user/libs/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/libs/panic.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 115):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir user/libs/panic.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -c $< -o $@
+
+obj/kern/schedule/sched.d: kern/schedule/sched.c | obj/kern/schedule/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/schedule/sched.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@riscv64-unknown-elf-gcc -I$(dir kern/schedule/sched.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/libs/hash.o: libs/hash.c | obj/libs/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/libs/hash.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 100):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir libs/hash.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/  -c $< -o $@
+
+# Not a target:
+kern/driver/clock.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+# Not a target:
+kern/trap/trap.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/user/faultread.d: user/faultread.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/faultread.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@riscv64-unknown-elf-gcc -I$(dir user/faultread.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+# Not a target:
+kern/debug/kmonitor.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/kern/mm/vmm.o: kern/mm/vmm.c | obj/kern/mm/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/mm/vmm.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir kern/mm/vmm.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -c $< -o $@
+
+# Not a target:
+kern/debug/panic.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+touch:
+#  Phony target (prerequisite of .PHONY).
+#  Implicit rule search has not been done.
+#  File does not exist.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 269):
+	$(V)$(foreach f,$(TOUCH_FILES),$(TOUCH) $(f))
+
+obj/user/softint.d: user/softint.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/softint.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@riscv64-unknown-elf-gcc -I$(dir user/softint.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+# Not a target:
+kern/mm/pmm.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+.SUFFIXES: .c .S .h
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+# Not a target:
+kern/libs/readline.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+tags:
+#  Phony target (prerequisite of .PHONY).
+#  Implicit rule search has not been done.
+#  File does not exist.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 290):
+	@echo TAGS ALL
+	$(V)rm -f cscope.files cscope.in.out cscope.out cscope.po.out tags
+	$(V)find . -type f -name "*.[chS]" >cscope.files
+	$(V)cscope -bq 
+	$(V)ctags -L cscope.files
+
+obj/kern/init/init.d: kern/init/init.c | obj/kern/init/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/init/init.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@riscv64-unknown-elf-gcc -I$(dir kern/init/init.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/user/libs/umain.o: user/libs/umain.c | obj/user/libs/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/libs/umain.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 115):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir user/libs/umain.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -c $< -o $@
+
+obj/user/exit.o: user/exit.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/exit.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir user/exit.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -c $< -o $@
+
+# Not a target:
+kern/mm/kmalloc.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+# Not a target:
+Makefile:
+#  Implicit rule search has been done.
+#  Last modified 2025-12-17 15:01:32
+#  File has been updated.
+#  Successfully updated.
+
+bin/kernel: obj/kern/init/init.o obj/kern/init/entry.o obj/kern/libs/readline.o obj/kern/libs/stdio.o obj/kern/debug/kmonitor.o obj/kern/debug/kdebug.o obj/kern/debug/panic.o obj/kern/driver/intr.o obj/kern/driver/picirq.o obj/kern/driver/console.o obj/kern/driver/clock.o obj/kern/driver/dtb.o obj/kern/trap/trapentry.o obj/kern/trap/trap.o obj/kern/mm/default_pmm.o obj/kern/mm/kmalloc.o obj/kern/mm/vmm.o obj/kern/mm/pmm.o obj/kern/process/proc.o obj/kern/process/switch.o obj/kern/process/entry.o obj/kern/schedule/default_sched.o obj/kern/schedule/default_sched_stride.o obj/kern/schedule/sched.o obj/kern/syscall/syscall.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o obj/__user_matrix.out obj/__user_pgdir.out obj/__user_forktest.out obj/__user_faultreadkernel.out obj/__user_testbss.out obj/__user_badsegment.out obj/__user_yield.out obj/__user_spin.out obj/__user_softint.out obj/__user_waitkill.out obj/__user_hello.out obj/__user_priority.out obj/__user_exit.out obj/__user_divzero.out obj/__user_faultread.out obj/__user_forktree.out obj/__user_badarg.out tools/kernel.ld | bin/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := bin/kernel
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := obj/kern/init/init.o obj/kern/init/entry.o obj/kern/libs/readline.o obj/kern/libs/stdio.o obj/kern/debug/kmonitor.o obj/kern/debug/kdebug.o obj/kern/debug/panic.o obj/kern/driver/intr.o obj/kern/driver/picirq.o obj/kern/driver/console.o obj/kern/driver/clock.o obj/kern/driver/dtb.o obj/kern/trap/trapentry.o obj/kern/trap/trap.o obj/kern/mm/default_pmm.o obj/kern/mm/kmalloc.o obj/kern/mm/vmm.o obj/kern/mm/pmm.o obj/kern/process/proc.o obj/kern/process/switch.o obj/kern/process/entry.o obj/kern/schedule/default_sched.o obj/kern/schedule/default_sched_stride.o obj/kern/schedule/sched.o obj/kern/syscall/syscall.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o obj/__user_matrix.out obj/__user_pgdir.out obj/__user_forktest.out obj/__user_faultreadkernel.out obj/__user_testbss.out obj/__user_badsegment.out obj/__user_yield.out obj/__user_spin.out obj/__user_softint.out obj/__user_waitkill.out obj/__user_hello.out obj/__user_priority.out obj/__user_exit.out obj/__user_divzero.out obj/__user_faultread.out obj/__user_forktree.out obj/__user_badarg.out tools/kernel.ld
+# automatic
+# | := 
+# automatic
+# < := obj/kern/init/init.o
+# automatic
+# ^ := obj/kern/init/init.o obj/kern/init/entry.o obj/kern/libs/readline.o obj/kern/libs/stdio.o obj/kern/debug/kmonitor.o obj/kern/debug/kdebug.o obj/kern/debug/panic.o obj/kern/driver/intr.o obj/kern/driver/picirq.o obj/kern/driver/console.o obj/kern/driver/clock.o obj/kern/driver/dtb.o obj/kern/trap/trapentry.o obj/kern/trap/trap.o obj/kern/mm/default_pmm.o obj/kern/mm/kmalloc.o obj/kern/mm/vmm.o obj/kern/mm/pmm.o obj/kern/process/proc.o obj/kern/process/switch.o obj/kern/process/entry.o obj/kern/schedule/default_sched.o obj/kern/schedule/default_sched_stride.o obj/kern/schedule/sched.o obj/kern/syscall/syscall.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o obj/__user_matrix.out obj/__user_pgdir.out obj/__user_forktest.out obj/__user_faultreadkernel.out obj/__user_testbss.out obj/__user_badsegment.out obj/__user_yield.out obj/__user_spin.out obj/__user_softint.out obj/__user_waitkill.out obj/__user_hello.out obj/__user_priority.out obj/__user_exit.out obj/__user_divzero.out obj/__user_faultread.out obj/__user_forktree.out obj/__user_badarg.out tools/kernel.ld
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 171):
+	@echo + ld $@
+	$(V)$(LD) $(LDFLAGS) -T tools/kernel.ld -o $@ $(KOBJS) --format=binary $(USER_BINS) --format=default
+	@$(OBJDUMP) -S $@ > $(call asmfile,kernel)
+	@$(OBJDUMP) -t $@ | $(SED) '1,/SYMBOL TABLE/d; s/ .* / /; /^$$/d' > $(call symfile,kernel)
+
+obj/kern/driver/clock.o: kern/driver/clock.c | obj/kern/driver/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/driver/clock.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir kern/driver/clock.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -c $< -o $@
+
+obj/kern/trap/trap.o: kern/trap/trap.c | obj/kern/trap/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/trap/trap.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir kern/trap/trap.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -c $< -o $@
+
+packall: clean
+#  Phony target (prerequisite of .PHONY).
+#  Implicit rule search has not been done.
+#  File does not exist.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 286):
+	@$(RM) -f $(HANDIN)
+	@tar -czf $(HANDIN) `find . -type f -o -type d | grep -v '^\.*$$' | grep -vF '$(HANDIN)'`
+
+obj/kern/debug/kmonitor.o: kern/debug/kmonitor.c | obj/kern/debug/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/debug/kmonitor.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir kern/debug/kmonitor.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -c $< -o $@
+
+obj/__user_faultread.out: obj/user/faultread.o tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o | obj/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/__user_faultread.out
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 131):
+	@riscv64-unknown-elf-ld -m elf64lriscv -nostdlib --gc-sections -T tools/user.ld -o $@ $(UOBJS) obj/user/faultread.o
+	@riscv64-unknown-elf-objdump -S $@ > $(call cgtype,$<,o,asm)
+	@riscv64-unknown-elf-objdump -t $@ | sed '1,/SYMBOL TABLE/d; s/ .* / /; /^$$/d' > $(call cgtype,$<,o,sym)
+
+obj/kern/debug/panic.o: kern/debug/panic.c | obj/kern/debug/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/debug/panic.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir kern/debug/panic.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -c $< -o $@
+
+debug: bin/ucore.img
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 226):
+	$(V)$(QEMU) \
+		-machine virt \
+		-nographic \
+		-bios default \
+		-device loader,file=$(UCOREIMG),addr=0x80200000\
+		-s -S
+
+obj/__user_priority.out: obj/user/priority.o tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o | obj/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/__user_priority.out
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# | := 
+# automatic
+# <  
+:= 
+# automatic
+# ^ := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 131):
+	@riscv64-unknown-elf-ld -m elf64lriscv -nostdlib --gc-sections -T tools/user.ld -o $@ $(UOBJS) obj/user/priority.o
+	@riscv64-unknown-elf-objdump -S $@ > $(call cgtype,$<,o,asm)
+	@riscv64-unknown-elf-objdump -t $@ | sed '1,/SYMBOL TABLE/d; s/ .* / /; /^$$/d' > $(call cgtype,$<,o,sym)
+
+obj/kern/mm/pmm.o: kern/mm/pmm.c | obj/kern/mm/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/mm/pmm.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir kern/mm/pmm.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -c $< -o $@
+
+# Not a target:
+user/yield.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/user/badarg.d: user/badarg.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/badarg.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@riscv64-unknown-elf-gcc -I$(dir user/badarg.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/user/matrix.o: user/matrix.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/matrix.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir user/matrix.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -c $< -o $@
+
+# Not a target:
+kern/libs/stdio.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/kern/process/:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 193):
+	@mkdir -p $@
+
+obj/kern/libs/readline.o: kern/libs/readline.c | obj/kern/libs/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/libs/readline.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir kern/libs/readline.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -c $< -o $@
+
+obj/kern/init/:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 193):
+	@mkdir -p $@
+
+obj/kern/driver/console.d: kern/driver/console.c | obj/kern/driver/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/driver/console.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@riscv64-unknown-elf-gcc -I$(dir kern/driver/console.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/kern/mm/kmalloc.o: kern/mm/kmalloc.c | obj/kern/mm/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/mm/kmalloc.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir kern/mm/kmalloc.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -c $< -o $@
+
+grade:
+#  Phony target (prerequisite of .PHONY).
+#  Implicit rule search has not been done.
+#  File does not exist.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 265):
+	$(V)$(MAKE) $(MAKEOPTS) clean
+	$(V)$(SH) tools/grade.sh
+
+obj/user/waitkill.d: user/waitkill.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/waitkill.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@riscv64-unknown-elf-gcc -I$(dir user/waitkill.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+# Not a target:
+user/badsegment.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+# Not a target:
+kern/mm/default_pmm.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/user/faultreadkernel.d: user/faultreadkernel.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/faultreadkernel.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@riscv64-unknown-elf-gcc -I$(dir user/faultreadkernel.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+# Not a target:
+kern/schedule/sched.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/user/spin.o: user/spin.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/spin.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir user/spin.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -c $< -o $@
+
+obj/kern/libs/:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 193):
+	@mkdir -p $@
+
+obj/kern/schedule/default_sched_stride.d: kern/schedule/default_sched_stride.c | obj/kern/schedule/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/schedule/default_sched_stride.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@riscv64-unknown-elf-gcc -I$(dir kern/schedule/default_sched_stride.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+# Not a target:
+libs/rand.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+# Not a target:
+user/libs/ulib.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/user/divzero.o: user/divzero.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/divzero.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir user/divzero.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -c $< -o $@
+
+# Not a target:
+user/testbss.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+# Not a target:
+user/pgdir.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+# Not a target:
+user/libs/initcode.S:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/kern/driver/intr.d: kern/driver/intr.c | obj/kern/driver/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/driver/intr.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@riscv64-unknown-elf-gcc -I$(dir kern/driver/intr.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/kern/libs/stdio.o: kern/libs/stdio.c | obj/kern/libs/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/libs/stdio.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir kern/libs/stdio.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -c $< -o $@
+
+# Not a target:
+user/libs/syscall.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+# Not a target:
+.S:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/kern/process/entry.o: kern/process/entry.S | obj/kern/process/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/process/entry.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir kern/process/entry.S) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -c $< -o $@
+
+# Not a target:
+.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/__user_waitkill.out: obj/user/waitkill.o tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o | obj/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/__user_waitkill.out
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 131):
+	@riscv64-unknown-elf-ld -m elf64lriscv -nostdlib --gc-sections -T tools/user.ld -o $@ $(UOBJS) obj/user/waitkill.o
+	@riscv64-unknown-elf-objdump -S $@ > $(call cgtype,$<,o,asm)
+	@riscv64-unknown-elf-objdump -t $@ | sed '1,/SYMBOL TABLE/d; s/ .* / /; /^$$/d' > $(call cgtype,$<,o,sym)
+
+obj/kern/schedule/sched.o: kern/schedule/sched.c | obj/kern/schedule/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/schedule/sched.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir kern/schedule/sched.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -c $< -o $@
+
+obj/user/priority.o: user/priority.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/priority.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir user/priority.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -c $< -o $@
+
+obj/__user_faultreadkernel.out: obj/user/faultreadkernel.o tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o | obj/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/__user_faultreadkernel.out
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 131):
+	@riscv64-unknown-elf-ld -m elf64lriscv -nostdlib --gc-sections -T tools/user.ld -o $@ $(UOBJS) obj/user/faultreadkernel.o
+	@riscv64-unknown-elf-objdump -S $@ > $(call cgtype,$<,o,asm)
+	@riscv64-unknown-elf-objdump -t $@ | sed '1,/SYMBOL TABLE/d; s/ .* / /; /^$$/d' > $(call cgtype,$<,o,sym)
+
+# Not a target:
+kern/init/init.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+# Not a target:
+tools/function.mk:
+#  Implicit rule search has been done.
+#  Last modified 2025-12-17 15:01:32
+#  File has been updated.
+#  Successfully updated.
+
+obj/user/faultread.o: user/faultread.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/faultread.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir user/faultread.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -c $< -o $@
+
+# Not a target:
+kern/process/entry.S:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/kern/debug/kdebug.o: kern/debug/kdebug.c | obj/kern/debug/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/debug/kdebug.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir kern/debug/kdebug.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -c $< -o $@
+
+obj/kern/driver/dtb.d: kern/driver/dtb.c | obj/kern/driver/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/driver/dtb.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@riscv64-unknown-elf-gcc -I$(dir kern/driver/dtb.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+# Not a target:
+user/libs/stdio.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+.SECONDEXPANSION:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/__user_testbss.out: obj/user/testbss.o tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o | obj/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/__user_testbss.out
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 131):
+	@riscv64-unknown-elf-ld -m elf64lriscv -nostdlib --gc-sections -T tools/user.ld -o $@ $(UOBJS) obj/user/testbss.o
+	@riscv64-unknown-elf-objdump -S $@ > $(call cgtype,$<,o,asm)
+	@riscv64-unknown-elf-objdump -t $@ | sed '1,/SYMBOL TABLE/d; s/ .* / /; /^$$/d' > $(call cgtype,$<,o,sym)
+
+obj/user/softint.o: user/softint.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/softint.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir user/softint.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -c $< -o $@
+
+# Not a target:
+kern/mm/vmm.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/libs/rand.d: libs/rand.c | obj/libs/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/libs/rand.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 100):
+	@riscv64-unknown-elf-gcc -I$(dir libs/rand.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/  -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/user/yield.o: user/yield.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/yield.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir user/yield.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -c $< -o $@
+
+spike: bin/ucore.img
+#  Phony target (prerequisite of .PHONY).
+#  Implicit rule search has not been done.
+#  File does not exist.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 240):
+	$(V)$(SPIKE) $(UCOREIMG)
+
+obj/kern/init/init.o: kern/init/init.c | obj/kern/init/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/init/init.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir kern/init/init.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -c $< -o $@
+
+# Not a target:
+kern/driver/console.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/__user_spin.out: obj/user/spin.o tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o | obj/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/__user_spin.out
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 131):
+	@riscv64-unknown-elf-ld -m elf64lriscv -nostdlib --gc-sections -T tools/user.ld -o $@ $(UOBJS) obj/user/spin.o
+	@riscv64-unknown-elf-objdump -S $@ > $(call cgtype,$<,o,asm)
+	@riscv64-unknown-elf-objdump -t $@ | sed '1,/SYMBOL TABLE/d; s/ .* / /; /^$$/d' > $(call cgtype,$<,o,sym)
+
+# Not a target:
+user/forktree.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/__user_exit.out: obj/user/exit.o tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o | obj/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/__user_exit.out
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 131):
+	@riscv64-unknown-elf-ld -m elf64lriscv -nostdlib --gc-sections -T tools/user.ld -o $@ $(UOBJS) obj/user/exit.o
+	@riscv64-unknown-elf-objdump -S $@ > $(call cgtype,$<,o,asm)
+	@riscv64-unknown-elf-objdump -t $@ | sed '1,/SYMBOL TABLE/d; s/ .* / /; /^$$/d' > $(call cgtype,$<,o,sym)
+
+obj/libs/printfmt.d: libs/printfmt.c | obj/libs/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/libs/printfmt.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 100):
+	@riscv64-unknown-elf-gcc -I$(dir libs/printfmt.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/  -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+# Not a target:
+kern/debug/kdebug.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/user/yield.d: user/yield.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/yield.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@riscv64-unknown-elf-gcc -I$(dir user/yield.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 193):
+	@mkdir -p $@
+
+# Not a target:
+.DEFAULT:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/user/priority.d: user/priority.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/priority.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@riscv64-unknown-elf-gcc -I$(dir user/priority.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+# Not a target:
+.h:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+# Not a target:
+kern/schedule/default_sched_stride.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+# Not a target:
+user/forktest.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+# Not a target:
+user/softint.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/__user_badarg.out: obj/user/badarg.o tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o | obj/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/__user_badarg.out
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 131):
+	@riscv64-unknown-elf-ld -m elf64lriscv -nostdlib --gc-sections -T tools/user.ld -o $@ $(UOBJS) obj/user/badarg.o
+	@riscv64-unknown-elf-objdump -S $@ > $(call cgtype,$<,o,asm)
+	@riscv64-unknown-elf-objdump -t $@ | sed '1,/SYMBOL TABLE/d; s/ .* / /; /^$$/d' > $(call cgtype,$<,o,sym)
+
+# Not a target:
+user/libs/panic.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/user/hello.d: user/hello.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/hello.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@riscv64-unknown-elf-gcc -I$(dir user/hello.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/user/badarg.o: user/badarg.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/badarg.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir user/badarg.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -c $< -o $@
+
+# Not a target:
+kern/driver/intr.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/user/badsegment.d: user/badsegment.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/badsegment.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@riscv64-unknown-elf-gcc -I$(dir user/badsegment.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/kern/schedule/default_sched.d: kern/schedule/default_sched.c | obj/kern/schedule/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/schedule/default_sched.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@riscv64-unknown-elf-gcc -I$(dir kern/schedule/default_sched.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+dist-clean: clean
+#  Phony target (prerequisite of .PHONY).
+#  Implicit rule search has not been done.
+#  File does not exist.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 280):
+	-$(RM) $(HANDIN)
+
+obj/kern/driver/console.o: kern/driver/console.c | obj/kern/driver/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/driver/console.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@echo + cc  
+$<
+	@riscv64-unknown-elf-gcc -I$(dir kern/driver/console.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -c $< -o $@
+
+obj/libs/:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 193):
+	@mkdir -p $@
+
+obj/kern/process/switch.d: kern/process/switch.S | obj/kern/process/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/process/switch.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@riscv64-unknown-elf-gcc -I$(dir kern/process/switch.S) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/user/waitkill.o: user/waitkill.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/waitkill.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir user/waitkill.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -c $< -o $@
+
+obj/kern/trap/trapentry.d: kern/trap/trapentry.S | obj/kern/trap/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/trap/trapentry.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@riscv64-unknown-elf-gcc -I$(dir kern/trap/trapentry.S) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/user/faultreadkernel.o: user/faultreadkernel.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/faultreadkernel.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir user/faultreadkernel.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -c $< -o $@
+
+obj/user/libs/ulib.d: user/libs/ulib.c | obj/user/libs/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/libs/ulib.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 115):
+	@riscv64-unknown-elf-gcc -I$(dir user/libs/ulib.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+# Not a target:
+kern/process/proc.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+clean:
+#  Phony target (prerequisite of .PHONY).
+#  Implicit rule search has not been done.
+#  File does not exist.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 276):
+	$(V)$(RM) $(GRADE_GDB_IN) $(GRADE_QEMU_OUT) cscope* tags
+	-$(RM) -r $(OBJDIR) $(BINDIR)
+
+obj/user/testbss.d: user/testbss.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/testbss.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@riscv64-unknown-elf-gcc -I$(dir user/testbss.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/user/pgdir.d: user/pgdir.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/pgdir.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@riscv64-unknown-elf-gcc -I$(dir user/pgdir.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/kern/schedule/default_sched_stride.o: kern/schedule/default_sched_stride.c | obj/kern/schedule/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/schedule/default_sched_stride.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir kern/schedule/default_sched_stride.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -c $< -o $@
+
+obj/user/libs/syscall.d: user/libs/syscall.c | obj/user/libs/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/libs/syscall.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 115):
+	@riscv64-unknown-elf-gcc -I$(dir user/libs/syscall.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+TARGETS: bin/kernel bin/ucore.img
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/user/libs/initcode.d: user/libs/initcode.S | obj/user/libs/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/libs/initcode.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 115):
+	@riscv64-unknown-elf-gcc -I$(dir user/libs/initcode.S) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/__user_softint.out: obj/user/softint.o tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o | obj/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/__user_softint.out
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 131):
+	@riscv64-unknown-elf-ld -m elf64lriscv -nostdlib --gc-sections -T tools/user.ld -o $@ $(UOBJS) obj/user/softint.o
+	@riscv64-unknown-elf-objdump -S $@ > $(call cgtype,$<,o,asm)
+	@riscv64-unknown-elf-objdump -t $@ | sed '1,/SYMBOL TABLE/d; s/ .* / /; /^$$/d' > $(call cgtype,$<,o,sym)
+
+# Not a target:
+kern/driver/dtb.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/__user_hello.out: obj/user/hello.o tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o | obj/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/__user_hello.out
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 131):
+	@riscv64-unknown-elf-ld -m elf64lriscv -nostdlib --gc-sections -T tools/user.ld -o $@ $(UOBJS) obj/user/hello.o
+	@riscv64-unknown-elf-objdump -S $@ > $(call cgtype,$<,o,asm)
+	@riscv64-unknown-elf-objdump -t $@ | sed '1,/SYMBOL TABLE/d; s/ .* / /; /^$$/d' > $(call cgtype,$<,o,sym)
+
+# Not a target:
+user/libs/umain.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+# Not a target:
+user/exit.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/kern/driver/intr.o: kern/driver/intr.c | obj/kern/driver/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/driver/intr.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir kern/driver/intr.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -c $< -o $@
+
+obj/kern/trap/:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 193):
+	@mkdir -p $@
+
+obj/kern/driver/picirq.d: kern/driver/picirq.c | obj/kern/driver/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/driver/picirq.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@riscv64-unknown-elf-gcc -I$(dir kern/driver/picirq.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/kern/process/entry.d: kern/process/entry.S | obj/kern/process/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/process/entry.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@riscv64-unknown-elf-gcc -I$(dir kern/process/entry.S) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/kern/process/proc.o: kern/process/proc.c | obj/kern/process/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/process/proc.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir kern/process/proc.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -c $< -o $@
+
+obj/kern/init/entry.d: kern/init/entry.S | obj/kern/init/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/init/entry.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@riscv64-unknown-elf-gcc -I$(dir kern/init/entry.S) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/user/libs/stdio.d: user/libs/stdio.c | obj/user/libs/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/libs/stdio.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 115):
+	@riscv64-unknown-elf-gcc -I$(dir user/libs/stdio.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+# Not a target:
+libs/printfmt.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+# Not a target:
+user/matrix.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/libs/string.d: libs/string.c | obj/libs/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/libs/string.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 100):
+	@riscv64-unknown-elf-gcc -I$(dir libs/string.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/  -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/kern/syscall/syscall.d: kern/syscall/syscall.c | obj/kern/syscall/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/syscall/syscall.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@riscv64-unknown-elf-gcc -I$(dir kern/syscall/syscall.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/kern/schedule/:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 193):
+	@mkdir -p $@
+
+obj/kern/driver/dtb.o: kern/driver/dtb.c | obj/kern/driver/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/driver/dtb.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir kern/driver/dtb.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -c $< -o $@
+
+# Not a target:
+tools/kernel.ld:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/kern/debug/kdebug.d: kern/debug/kdebug.c | obj/kern/debug/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/debug/kdebug.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@riscv64-unknown-elf-gcc -I$(dir kern/debug/kdebug.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/kern/mm/:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 193):
+	@mkdir -p $@
+
+obj/__user_pgdir.out: obj/user/pgdir.o tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o | obj/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/__user_pgdir.out
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 131):
+	@riscv64-unknown-elf-ld -m elf64lriscv -nostdlib --gc-sections -T tools/user.ld -o $@ $(UOBJS) obj/user/pgdir.o
+	@riscv64-unknown-elf-objdump -S $@ > $(call cgtype,$<,o,asm)
+	@riscv64-unknown-elf-objdump -t $@ | sed '1,/SYMBOL TABLE/d; s/ .* / /; /^$$/d' > $(call cgtype,$<,o,sym)
+
+obj/user/forktree.d: user/forktree.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/forktree.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@riscv64-unknown-elf-gcc -I$(dir user/forktree.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+# Not a target:
+user/spin.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/libs/rand.o: libs/rand.c | obj/libs/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/libs/rand.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 100):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir libs/rand.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/  -c $< -o $@
+
+# Not a target:
+kern/schedule/default_sched.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+# Not a target:
+kern/process/switch.S:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/user/:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 193):
+	@mkdir -p $@
+
+# Not a target:
+kern/trap/trapentry.S:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+# Not a target:
+user/divzero.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+.DELETE_ON_ERROR:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/libs/printfmt.o: libs/printfmt.c | obj/libs/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/libs/printfmt.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 100):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir libs/printfmt.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/  -c $< -o $@
+
+obj/user/forktest.d: user/forktest.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/forktest.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@riscv64-unknown-elf-gcc -I$(dir user/forktest.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/kern/process/proc.d: kern/process/proc.c | obj/kern/process/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/process/proc.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@riscv64-unknown-elf-gcc -I$(dir kern/process/proc.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/user/libs/panic.d: user/libs/panic.c | obj/user/libs/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/libs/panic.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 115):
+	@riscv64-unknown-elf-gcc -I$(dir user/libs/panic.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/libs/hash.d: libs/hash.c | obj/libs/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/libs/hash.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 100):
+	@riscv64-unknown-elf-gcc -I$(dir libs/hash.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/  -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/user/pgdir.o: user/pgdir.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/pgdir.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir user/pgdir.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -c $< -o $@
+
+obj/user/hello.o: user/hello.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/hello.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir user/hello.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -c $< -o $@
+
+# Not a target:
+user/priority.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/__user_badsegment.out: obj/user/badsegment.o tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o | obj/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/__user_badsegment.out
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 131):
+	@riscv64-unknown-elf-ld -m elf64lriscv -nostdlib --gc-sections -T tools/user.ld -o $@ $(UOBJS) obj/user/badsegment.o
+	@riscv64-unknown-elf-objdump -S $@ > $(call cgtype,$<,o,asm)
+	@riscv64-unknown-elf-objdump -t $@ | sed '1,/SYMBOL TABLE/d; s/ .* / /; /^$$/d' > $(call cgtype,$<,o,sym)
+
+obj/kern/mm/vmm.d: kern/mm/vmm.c | obj/kern/mm/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/mm/vmm.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@riscv64-unknown-elf-gcc -I$(dir kern/mm/vmm.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/user/badsegment.o: user/badsegment.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/badsegment.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir user/badsegment.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -c $< -o $@
+
+obj/__user_forktree.out: obj/user/forktree.o tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o | obj/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/__user_forktree.out
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 131):
+	@riscv64-unknown-elf-ld -m elf64lriscv -nostdlib --gc-sections -T tools/user.ld -o $@ $(UOBJS) obj/user/forktree.o
+	@riscv64-unknown-elf-objdump -S $@ > $(call cgtype,$<,o,asm)
+	@riscv64-unknown-elf-objdump -t $@ | sed '1,/SYMBOL TABLE/d; s/ .* / /; /^$$/d' > $(call cgtype,$<,o,sym)
+
+obj/kern/schedule/default_sched.o: kern/schedule/default_sched.c | obj/kern/schedule/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/schedule/default_sched.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir kern/schedule/default_sched.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -c $< -o $@
+
+# Not a target:
+user/faultread.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/kern/process/switch.o: kern/process/switch.S | obj/kern/process/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/process/switch.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir kern/process/switch.S) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -c $< -o $@
+
+# Not a target:
+kern/init/entry.S:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/kern/trap/trapentry.o: kern/trap/trapentry.S | obj/kern/trap/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/trap/trapentry.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir kern/trap/trapentry.S) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -c $< -o $@
+
+# Not a target:
+kern/driver/picirq.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+# Not a target:
+user/hello.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+obj/user/libs/ulib.o: user/libs/ulib.c | obj/user/libs/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/libs/ulib.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 115):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir user/libs/ulib.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -c $< -o $@
+
+obj/__user_forktest.out: obj/user/forktest.o tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o | obj/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/__user_forktest.out
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := tools/user.ld obj/user/libs/umain.o obj/user/libs/stdio.o obj/user/libs/initcode.o obj/user/libs/ulib.o obj/user/libs/syscall.o obj/user/libs/panic.o obj/libs/rand.o obj/libs/hash.o obj/libs/printfmt.o obj/libs/string.o
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 131):
+	@riscv64-unknown-elf-ld -m elf64lriscv -nostdlib --gc-sections -T tools/user.ld -o $@ $(UOBJS) obj/user/forktest.o
+	@riscv64-unknown-elf-objdump -S $@ > $(call cgtype,$<,o,asm)
+	@riscv64-unknown-elf-objdump -t $@ | sed '1,/SYMBOL TABLE/d; s/ .* / /; /^$$/d' > $(call cgtype,$<,o,sym)
+
+obj/user/testbss.o: user/testbss.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/testbss.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir user/testbss.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -c $< -o $@
+
+obj/user/libs/umain.d: user/libs/umain.c | obj/user/libs/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/libs/umain.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 115):
+	@riscv64-unknown-elf-gcc -I$(dir user/libs/umain.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/user/exit.d: user/exit.c | obj/user/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/exit.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 116):
+	@riscv64-unknown-elf-gcc -I$(dir user/exit.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/kern/driver/:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 193):
+	@mkdir -p $@
+
+obj/kern/driver/clock.d: kern/driver/clock.c | obj/kern/driver/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/driver/clock.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@riscv64-unknown-elf-gcc -I$(dir kern/driver/clock.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+obj/user/libs/syscall.o: user/libs/syscall.c | obj/user/libs/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/libs/syscall.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 115):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir user/libs/syscall.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -c $< -o $@
+
+obj/user/libs/initcode.o: user/libs/initcode.S | obj/user/libs/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/user/libs/initcode.o
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 115):
+	@echo + cc $<
+	@riscv64-unknown-elf-gcc -I$(dir user/libs/initcode.S) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Iuser/include/ -Iuser/libs/ -c $< -o $@
+
+obj/kern/trap/trap.d: kern/trap/trap.c | obj/kern/trap/
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  Modification time never checked.
+#  File has not been updated.
+# automatic
+# @ := obj/kern/trap/trap.d
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/9=11%
+#  recipe to execute (from 'Makefile', line 161):
+	@riscv64-unknown-elf-gcc -I$(dir kern/trap/trap.c) -mcmodel=medany -O2 -std=gnu99 -Wno-unused -fno-builtin -Wall -nostdinc  -fno-stack-protector -ffunction-sections -fdata-sections -g -Ilibs/ -Ikern/debug/ -Ikern/driver/ -Ikern/trap/ -Ikern/mm/ -Ikern/libs/ -Ikern/sync/ -Ikern/fs/ -Ikern/process -Ikern/schedule -Ikern/syscall -MM $< -MT "$(patsubst %.d,%.o,$@) $@"> $@
+
+# Not a target:
+libs/string.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+# files hash-table stats:
+# Load=214/1024=21%, Rehash=0, Collisions=75/903=8%
+# VPATH Search Paths
+
+# No 'vpath' search paths.
+
+# No general ('VPATH' variable) search path.
+
+# strcache buffers: 1 (0) / strings = 327 / storage = 5065 B / avg = 15 B
+# current buf: size = 8162 B / used = 5065 B / count = 327 / avg = 15 B
+
+# strcache performance: lookups = 1165 / hit rate = 71%
+# hash-table stats:
+# Load=327/8192=4%, Rehash=0, Collisions=50/1165=4%
+# Finished Make data base on Fri Jan 02 21:56:21 2026
+
+ 
